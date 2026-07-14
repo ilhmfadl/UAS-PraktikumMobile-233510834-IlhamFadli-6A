@@ -239,8 +239,3 @@ Password : emilyspass
 
 Catatan: bisa juga login memakai email emilys@email.com, aplikasi otomatis mengambil bagian sebelum simbol "@" sebagai username.
 
----
-
-## 12. Lisensi
-
-Didistribusikan di bawah lisensi MIT. Detail lengkap ada di file LICENSE.
